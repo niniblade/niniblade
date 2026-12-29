@@ -1,7 +1,7 @@
 # Youssef Akremi — `@niniblade`
 
 3rd-year Software Engineering student at **INSAT** (Tunis, Tunisia), graduating 2029.
-Interested in **LLM post-training, trustworthy agentic systems, and high-performance C++/GPU systems**.
+Interested in **LLM post-training, trustworthy agentic systems, and high-performance GPU systems**.
 
 ## Featured work
 
